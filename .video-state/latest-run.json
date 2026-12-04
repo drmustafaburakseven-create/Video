@@ -1,1 +1,1 @@
-{"run_id": "47050367561", "run_attempt": "1", "commit": "3d95b852eec884122238860d02d9c687fd0abebb", "result": {"status": "blocked", "auto_published": false, "video_not_created": true, "message": "Narration must begin with the selected hook."}}
+{"run_id": "47354179645", "run_attempt": "1", "commit": "3d95b852eec884122238860d02d9c687fd0abebb", "result": {"status": "blocked", "auto_published": false, "video_not_created": true, "message": "Narration must begin with the selected hook."}}
